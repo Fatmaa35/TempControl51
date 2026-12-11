@@ -2,7 +2,7 @@
 
 LM35 sensörüyle ortam sıcaklığını ölçen, sıcaklık arttıkça 12V bir fanı PWM ile giderek daha hızlı çalıştıran ve sıcaklık tehlikeli seviyeye çıkınca buzzer ve LED ile alarm veren, eşik değerleri keypad'den ayarlanabilen bir termostat. Kod **Keil µVision (C51)** ile yazıldı, devre **Proteus 8** ile simüle edildi.
 
-## Devre
+## Devre Şeması
 
 ![Proteus devresi](TempControl51/img/devre.png)
 
