@@ -4,11 +4,11 @@ LM35 sensörüyle ortam sıcaklığını ölçen, sıcaklık arttıkça 12V bir 
 
 ## Devre
 
-![Proteus devresi](img/devre.png)
+![Proteus devresi](TempControl51/img/devre.png)
 
 ## Demo videosu
 
-[Simülasyon videosunu izle](demo_videosu/TempControl51_demo.mp4)
+[Simülasyon videosunu izle](TempControl51/demo_videosu/TempControl51_demo.mp4)
 
 ## Çalışma şekli
 
