@@ -5,6 +5,9 @@ LM35 sensörüyle ortam sıcaklığını ölçen, sıcaklık arttıkça 12V bir 
 ## Devre
 
 ![Proteus devresi](img/devre.png)
+## Demo videosu
+
+[![Demo videosunu izle](img/demo_kapak.png)](https://drive.google.com/file/d/1M_icEDGPe8YWG5cYrGcFsDSzZy7K7cW6/view?usp=drive_link)
 
 ## Çalışma şekli
 
