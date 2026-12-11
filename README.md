@@ -8,8 +8,7 @@ LM35 sensörüyle ortam sıcaklığını ölçen, sıcaklık arttıkça 12V bir 
 
 ## Demo videosu
 
-[Simülasyon videosunu izle](TempControl51/demo_videosu/TempControl51_demo.mp4)
-
+[![Demo videosunu izle](TempControl51/img/demo_kapak.png)](https://drive.google.com/file/d/1M_icEDGPe8YWG5cYrGcFsDSzZy7K7cW6/view?usp=drive_link)
 ## Çalışma şekli
 
 1. LCD'de anlık sıcaklık, fan hızı ve eşik değerleri gösterilir.
